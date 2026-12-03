@@ -1,4 +1,4 @@
-# Heart Disease Prediction Using Support Vector Machine (SVM)
+# Heart Disease Prediction Using Support Vector Machine 
 
 ## Overview
 
